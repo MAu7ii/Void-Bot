@@ -1,0 +1,13 @@
+
+{
+  "name": "void-bot",
+  "version": "1.0.0",
+  "description": "Void Bot Discord Protection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
